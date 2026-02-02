@@ -1,27 +1,27 @@
-# Usos, referencias y buenas prácticas de los archivos README
+# Uses, references, and best practices of README files
 
-## Introducción
+## Introduction
 
-En los proyectos de software, la documentación cumple un papel fundamental para facilitar la comprensión y el correcto uso del código. Entre los distintos elementos de documentación, el archivo README destaca por ser uno de los más importantes, ya que suele ser el primer punto de contacto entre el proyecto y sus usuarios o desarrolladores. Comprender los usos del README, las referencias que lo respaldan y las buenas prácticas para su elaboración permite mejorar la calidad, accesibilidad y profesionalismo de los proyectos de software.
+In software projects, documentation plays a fundamental role in facilitating the understanding and proper use of code. Among the different documentation elements, the README file stands out as one of the most important, as it is usually the first point of contact between the project and its users or developers. Understanding the uses of the README, the references that support it, and the best practices for its creation helps improve the quality, accessibility, and professionalism of software projects.
 
-## Usos del archivo README
+## Uses of the README file
 
-El archivo README tiene como uso principal explicar de manera general el propósito de un proyecto. A través de este documento, el lector puede conocer qué hace el software, para qué fue creado y cuál es su alcance. Esto resulta especialmente útil cuando una persona accede por primera vez a un repositorio y necesita entender rápidamente de qué trata el proyecto sin analizar directamente el código fuente.
+The main purpose of a README file is to generally explain the purpose of a project. Through this document, the reader can learn what the software does, why it was created, and what its scope is. This is especially useful when someone accesses a repository for the first time and needs to quickly understand what the project is about without directly analyzing the source code.
 
-Otro uso importante del README es servir como guía básica para la instalación y ejecución del proyecto. En él se suelen incluir instrucciones sencillas que indican cómo configurar el entorno necesario y cómo poner en funcionamiento el programa. Además, el README funciona como una referencia rápida para desarrolladores, ya que puede contener información sobre tecnologías utilizadas, dependencias y ejemplos de uso. De esta forma, se facilita el trabajo colaborativo y se reduce el tiempo de aprendizaje dentro de un proyecto.
+Another important use of the README is to serve as a basic guide for installing and running the project. It usually includes simple instructions that explain how to configure the required environment and how to execute the program. In addition, the README works as a quick reference for developers, as it may contain information about the technologies used, dependencies, and usage examples. In this way, collaborative work is facilitated and the learning curve within a project is reduced.
 
-## Referencias y estándares en los archivos README
+## References and standards in README files
 
-En la actualidad, la mayoría de los archivos README se escriben utilizando el formato Markdown, identificado por la extensión `.md`. Este formato se ha convertido en un estándar debido a su simplicidad y facilidad para dar formato al texto mediante títulos, listas, enlaces y bloques de código. Plataformas como GitHub recomiendan el uso de README.md, ya que permiten una visualización clara y ordenada del contenido directamente en el repositorio.
+Currently, most README files are written using the Markdown format, identified by the `.md` extension. This format has become a standard due to its simplicity and ease of formatting text using headings, lists, links, and code blocks. Platforms such as GitHub recommend the use of README.md, as it allows clear and organized content visualization directly within the repository.
 
-Las principales referencias para la elaboración de archivos README provienen de la documentación oficial de GitHub y de guías especializadas en Markdown. Estas fuentes establecen lineamientos generales sobre la estructura y el contenido recomendado, promoviendo una documentación clara y uniforme en proyectos de software, tanto académicos como profesionales.
+The main references for creating README files come from GitHub’s official documentation and specialized Markdown guides. These sources establish general guidelines regarding structure and recommended content, promoting clear and consistent documentation in software projects, both academic and professional.
 
-## Buenas prácticas en la elaboración de archivos README
+## Best practices for creating README files
 
-Entre las buenas prácticas más importantes al crear un archivo README se encuentra la claridad en la redacción. El contenido debe ser comprensible y directo, evitando explicaciones innecesariamente largas o ambiguas. Asimismo, es recomendable organizar la información en secciones bien definidas, lo que facilita la lectura y la localización rápida de la información.
+Among the most important best practices when creating a README file is clarity in writing. The content should be understandable and straightforward, avoiding unnecessarily long or ambiguous explanations. Likewise, it is recommended to organize the information into well-defined sections, which facilitates reading and quick access to information.
 
-Otra buena práctica es mantener el README actualizado conforme el proyecto evoluciona. Un archivo con información desactualizada puede generar confusión y dificultar el uso del software. Además, el README debe redactarse pensando en el lector, asumiendo que no tiene conocimientos previos del proyecto. Incluir ejemplos simples y utilizar un lenguaje accesible contribuye a una mejor comprensión y fomenta la colaboración.
+Another good practice is to keep the README updated as the project evolves. A file with outdated information can cause confusion and hinder the proper use of the software. Additionally, the README should be written with the reader in mind, assuming they have no prior knowledge of the project. Including simple examples and using accessible language contributes to better understanding and encourages collaboration.
 
-## Conclusión
+## Conclusion
 
-En conclusión, el archivo README cumple un papel esencial dentro de los proyectos de software al concentrar información clave sobre su uso, funcionamiento y contexto. Sus usos permiten orientar a usuarios y desarrolladores, mientras que las referencias y estándares, como Markdown y las recomendaciones de GitHub, garantizan una documentación clara y estructurada. La aplicación de buenas prácticas en su elaboración convierte al README en una herramienta eficaz de comunicación, fortaleciendo la calidad y profesionalismo de cualquier proyecto.
+In conclusion, the README file plays an essential role in software projects by concentrating key information about their use, functionality, and context. Its uses help guide users and developers, while references and standards, such as Markdown and GitHub recommendations, ensure clear and well-structured documentation. Applying best practices in its creation turns the README into an effective communication tool, strengthening the quality and professionalism of any project.
